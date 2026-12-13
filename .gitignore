@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.coverage
+
+# Next.js
+.next/
+out/
+node_modules/
+frontend/.env.local
+frontend/.vercel/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Uploaded data / local artifacts
+*.joblib
+*.pkl
+uploads/
+
+# Generated PDF inspection renders
+docs/rendered/
+docs/contact.png
