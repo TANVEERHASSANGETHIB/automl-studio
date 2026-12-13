@@ -27,3 +27,6 @@ uploads/
 # Generated PDF inspection renders
 docs/rendered/
 docs/contact.png
+
+# Local Claude Code MCP config
+.mcp.json
