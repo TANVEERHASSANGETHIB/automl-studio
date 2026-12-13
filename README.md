@@ -2,6 +2,13 @@
 
 **AutoML Studio** is a browser-based tool for inspecting tabular CSV datasets and comparing classical supervised machine-learning algorithms without writing Python code. It is designed as an academic project prototype and research demonstration.
 
+## Live demo
+
+- **Web app:** https://automl-studio-steel.vercel.app
+- **API:** https://automl-studio-api-zo7k.onrender.com (interactive docs at `/docs`)
+
+The API runs on Render's free tier and sleeps when idle, so the first request after a pause can take 30-60 seconds.
+
 ## What it does
 
 1. Upload a CSV dataset and inspect its shape, data types, missing values, duplicates and sample records.
